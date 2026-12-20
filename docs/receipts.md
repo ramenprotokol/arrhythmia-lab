@@ -1,6 +1,6 @@
 # Build receipts
 
-Backs the README's "Who built it". Round 1 (one day, Claude Sonnet 5.5 with Sonnet helpers) comes first; round 2 (Sonnet 5.5 leading three Opus 5.5
+Backs "Who built it" in [details.md](details.md). Round 1 (one day, Claude Sonnet 5.5 with Sonnet helpers) comes first; round 2 (Sonnet 5.5 leading three Opus 5.5
 specialist agents) follows; round 3 (fixes from an independent review) is at the end. One line per task.
 
 ## Who did what (read this first)
